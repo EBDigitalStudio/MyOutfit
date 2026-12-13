@@ -5,13 +5,24 @@ const browser=await chromium.launch({channel:'chrome',headless:true});
 const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await context.newPage(),errors=[];
 page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
 const legacy=JSON.parse(await readFile(new URL('./fixtures/wardrobe-v3.json',import.meta.url),'utf8'));
+const base=process.env.MYOUTFIT_TEST_URL||'http://127.0.0.1:4173';
 try{
- await page.goto('http://127.0.0.1:4173/#guardarropa');await page.locator('#add-garment').waitFor();
+ await page.goto(`${base}/#guardarropa`);await page.locator('#add-garment').waitFor();
  await page.evaluate(async items=>{const {initialState}=await import('./js/services/storage.js'),{transact}=await import('./js/services/database.js');const s=initialState(items);delete s.inventoryVersion;s.items[0].quantity=3;s.items[0].availableQuantity=1;s.items[1].status='archived';s.items=s.items.filter(x=>x.id!=='J03');s.items.find(x=>x.id==='S05').illustration.customized=true;s.items.push({...structuredClone(items[0]),id:'personal'});await transact(()=>s);},legacy);
  await page.reload();await page.locator('#add-garment').waitFor();
  const read=()=>page.evaluate(async()=>structuredClone((await import('./js/services/storage.js')).getState()));
  let state=await read();assert.equal(state.items.length,47);assert.equal(state.items[0].availableQuantity,1);assert.equal(state.items[1].status,'archived');assert.ok(!state.items.some(x=>x.id==='J03'));assert.equal(state.inventoryConflicts.length,1);
  await page.reload();await page.locator('#add-garment').waitFor();assert.deepEqual(await read(),state);console.log('OK migration in real IndexedDB, edits, deletions, archives and reload idempotence');
+ assert.equal(await page.locator('.migration-notice').count(),0);
+ await page.goto(`${base}/#inicio`);await page.locator('.migration-notice').waitFor();
+ await page.getByRole('button',{name:'Cerrar aviso'}).click();await page.locator('.migration-notice').waitFor({state:'detached'});
+ await page.reload();await page.locator('main h1').waitFor();assert.equal(await page.locator('.migration-notice').count(),0);
+ await page.evaluate(()=>localStorage.removeItem('myoutfit-migration-notice-dismissed'));await page.reload();await page.locator('.migration-notice').waitFor();
+ await page.goto(`${base}/#configuracion`);await page.locator('#export-backup').waitFor();
+ const downloadPromise=page.waitForEvent('download');await page.locator('#export-backup').click();await downloadPromise;
+ await page.goto(`${base}/#inicio`);await page.locator('main h1').waitFor();assert.equal(await page.locator('.migration-notice').count(),0);
+ console.log('OK migration notice closes persistently, is home-only, and hides after JSON export');
+ await page.goto(`${base}/#guardarropa`);await page.locator('#add-garment').waitFor();
  const rollback=await page.evaluate(async items=>{const {initialState}=await import('./js/services/storage.js'),{transact,readDatabase}=await import('./js/services/database.js'),{migrateInventory}=await import('./js/services/inventory-migrations.js'),{loadInventory}=await import('./js/services/inventory.js');const seed=await loadInventory(),old=initialState(items);delete old.inventoryVersion;await transact(()=>old);const before=JSON.stringify(await readDatabase()),original=IDBObjectStore.prototype.put;IDBObjectStore.prototype.put=function(){throw new DOMException('Test quota','QuotaExceededError');};try{await transact(current=>migrateInventory(current,seed));return false;}catch{return before===JSON.stringify(await readDatabase());}finally{IDBObjectStore.prototype.put=original;}},legacy);
  assert.ok(rollback);await page.reload();await page.locator('#add-garment').waitFor();console.log('OK atomic rollback on migration write failure and successful retry');
  for(const id of ['S05','S07','R05','CF01','CM01','CM02','CM03','CM04','CM05','CM06','J04','J05','J06','SC01','PV01','C08','C09','C10']){
@@ -36,7 +47,8 @@ try{
  await page.reload();await page.locator('#add-garment').waitFor();assert.equal((await read()).items.length,46);
  console.log('OK real import of v3 JSON preserves favorites, history and preferences; new backups retain deletions after reload');
 
- await page.evaluate(async()=>{const {garmentSVG}=await import('./js/components/illustrations.js'),{loadInventory}=await import('./js/services/inventory.js');document.querySelector('#toast-region')?.remove();document.querySelector('main').innerHTML='<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:12px">'+(await loadInventory()).filter(x=>['S05','S07','R05','CF01','camisas','sacos','pantalones','C08','C09','C10'].some(k=>x.id===k||x.category===k)).map(x=>`<div>${garmentSVG(x)}<p>${x.id} ${x.name}</p></div>`).join('')+'</div>';});
+ const darkIllustrations=await page.evaluate(async()=>{const {garmentSVG}=await import('./js/components/illustrations.js'),{loadInventory}=await import('./js/services/inventory.js'),items=await loadInventory();document.documentElement.dataset.theme='dark';document.querySelector('#toast-region')?.remove();document.querySelector('main').innerHTML=['SC01','PV01','C10'].map(id=>garmentSVG(items.find(x=>x.id===id))).join('');return [...document.querySelectorAll('.garment-svg')].map(svg=>getComputedStyle(svg).filter);});
+ assert.equal(darkIllustrations.length,3);assert.ok(darkIllustrations.every(filter=>filter!=='none'));console.log('OK dark blazer, trousers and Derby illustrations get subtle contrast without changing garment colors');
  await page.setViewportSize({width:1440,height:1000});await mkdir('.test-tools/artifacts/phase1',{recursive:true});await page.screenshot({path:'.test-tools/artifacts/phase1/models.png',fullPage:true});
  assert.deepEqual(errors,[]);console.log('OK no console errors; SVG review sheet saved');
 }finally{await browser.close();}

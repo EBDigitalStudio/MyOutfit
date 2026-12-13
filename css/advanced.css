@@ -4,3 +4,6 @@
 @media(max-width:360px){.pin-grid{grid-template-columns:1fr}.style-grid{gap:10px}.style-choice{padding:10px}.outfit-preview figcaption strong{overflow-wrap:anywhere}}
 
 .engine-field input[type=range]{margin:0;max-width:100%;box-sizing:border-box}
+.migration-notice{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+:root[data-theme=dark] .garment-svg{filter:drop-shadow(0 0 1px #DCE7DE99)}
+:root[data-theme=dark] .migration-notice-close{flex:none;color:var(--text);background:var(--soft)}

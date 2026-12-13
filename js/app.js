@@ -14,6 +14,8 @@ import { getState, getTheme, subscribe } from './services/storage.js';
 import { withUsage } from './services/statistics-service.js';
 import { setCatalog } from './services/runtime.js';
 import { initializePWA } from './services/pwa.js';
+import { isMigrationNoticeDismissed, dismissMigrationNotice } from './services/migration-notice.js';
+import { toast } from './components/toast.js';
 let theme=getTheme();
 const media=window.matchMedia('(prefers-color-scheme: dark)');
 function applyTheme() { document.documentElement.dataset.theme=theme==='system'?(media.matches?'dark':'light'):theme; }
@@ -29,7 +31,7 @@ try {
   const recommendation=route==='inicio'?generateOutfits(items,curated,rules,{...state.settings,history:state.history,preferences:state.preferences}).results[0]:null;
   const views={inicio:()=>renderHome(activeItems,recommendation,state.settings.name),guardarropa:()=>renderWardrobe(items,params),generador:renderGenerator,favoritos:renderFavorites,historial:renderHistory,estadisticas:()=>renderStatistics(activeItems),configuracion:()=>renderSettings(theme)};
   main.innerHTML=views[route]();
-  if(state.inventoryConflicts?.length){const notice=document.createElement('aside');notice.className='panel';notice.setAttribute('role','status');notice.textContent='Actualización del guardarropa: se corrigió S05 y se conservó tu diseño anterior. Exportá una copia JSON desde Configuración para conservar también ese diseño.';main.prepend(notice);}
+  if(route==='inicio'&&state.inventoryConflicts?.length){try{if(!isMigrationNoticeDismissed()){const notice=document.createElement('aside'),message=document.createElement('span'),close=document.createElement('button');notice.className='panel migration-notice';notice.setAttribute('role','status');message.textContent='Actualización del guardarropa: se corrigió S05 y se conservó tu diseño anterior. Exportá una copia JSON desde Configuración para conservar también ese diseño.';close.className='icon-button migration-notice-close';close.type='button';close.setAttribute('aria-label','Cerrar aviso');close.textContent='×';notice.append(message,close);main.prepend(notice);}}catch(error){toast(error.message,true);}}
   if(route==='guardarropa') bindWardrobe(items,params);
   if(route==='generador') bindGenerator({items,curated,rules},refresh?new URLSearchParams():params);
   if(route==='favoritos') bindFavorites({rules,curated});
@@ -41,6 +43,7 @@ try {
  }
  startRouter(render);subscribe(()=>render(activeRoute,activeParams,true));
  main.addEventListener('click',event=>{const id=event.target.closest('[data-garment]')?.dataset.garment;if(id){const item=withUsage(getState().items,getState().history).find(item=>item.id===id);if(item)showGarment(item);}});
+ main.addEventListener('click',event=>{if(!event.target.closest('.migration-notice-close'))return;try{dismissMigrationNotice();main.querySelector('.migration-notice')?.remove();}catch(error){toast(error.message,true);}});
  initializePWA();
 } catch(error) {
  console.error('Error al cargar MyOutfit:',error);

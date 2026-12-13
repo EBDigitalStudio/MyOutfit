@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 const root = process.cwd();
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png':'image/png' };
+const port = Number(process.env.PORT) || 4173;
 http.createServer(async (req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
@@ -12,4 +13,4 @@ http.createServer(async (req, res) => {
     res.writeHead(200, { 'Content-Type': `${types[path.extname(target)] || 'application/octet-stream'}; charset=utf-8`, 'Cache-Control': 'no-cache' });
     res.end(body);
   } catch { res.writeHead(404).end('Archivo no encontrado'); }
-}).listen(4173, '127.0.0.1', () => console.log('MyOutfit: http://127.0.0.1:4173'));
+}).listen(port, '127.0.0.1', () => console.log(`MyOutfit: http://127.0.0.1:${port}`));

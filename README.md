@@ -1,4 +1,4 @@
-# MyOutfit · 4.0.0
+# MyOutfit · 4.0.1
 
 **Your wardrobe. Your style.** Guardarropa personal, generador contextual, atuendos formales, favoritos e historial. HTML, CSS, JavaScript ES Modules, SVG, JSON, IndexedDB y PWA; sin frameworks, backend ni dependencias de ejecución. Conserva el diseño y los modos claro, oscuro y sistema.
 
@@ -55,7 +55,7 @@ IndexedDB `myoutfit` mantiene su estructura y esquema de documento en versión 1
 
 No se reinicializa la base ni se borran cantidades, disponibilidad, favoritos, historial, preferencias o prendas personales. No se restauran prendas antiguas eliminadas ni se desarchivan prendas. Los IDs nuevos ya ocupados mantienen su contenido. Las bajas posteriores se registran en `deletedBaseIds`.
 
-S05 se corrige conservando los datos personales. Si su diseño estaba personalizado, la versión anterior completa queda en `inventoryConflicts`, se muestra un aviso y se incluye en la exportación JSON. No se crea una segunda prenda activa. Una escritura fallida revierte la transacción completa.
+S05 se corrige conservando los datos personales. Si su diseño estaba personalizado, la versión anterior completa queda en `inventoryConflicts`, se muestra un aviso en Inicio y se incluye en la exportación JSON. El aviso se puede cerrar de forma persistente y también se oculta al generar una copia JSON. No se crea una segunda prenda activa. Una escritura fallida revierte la transacción completa.
 
 Las copias antiguas de esquema 1 siguen siendo válidas. Las nuevas admiten tres o cuatro prendas y conservan versión de inventario, bajas y conflictos. Combinar conserva el destino ante IDs coincidentes; reemplazar aplica la copia tras la confirmación existente. Las referencias ausentes siguen siendo válidas gracias a instantáneas verificadas. El tema se aplica después de confirmar los datos, sin presentar un fallo de LocalStorage como pérdida de IndexedDB.
 
@@ -63,7 +63,7 @@ Las copias antiguas de esquema 1 siguen siendo válidas. Las nuevas admiten tres
 
 Sitio existente: **https://ebdigitalstudio.github.io/MyOutfit/**. Repositorio existente: **https://github.com/EBDigitalStudio/MyOutfit**, rama `main`. Se conservan las rutas relativas, el dominio, el manifest y el alcance del Service Worker.
 
-`sw.js` utiliza la versión **4.0.0** y precarga 77 recursos locales. La actualización se comprueba al registrar el worker, al volver a la pestaña y al recuperar conexión. El usuario puede guardar los formularios abiertos antes de aceptar «Actualizar ahora». Al activar, se retiran únicamente las cachés con el prefijo de MyOutfit para ese alcance; IndexedDB permanece intacto. El modo offline requiere una primera carga completa.
+`sw.js` utiliza la versión **4.0.1** y precarga los recursos locales. La actualización se comprueba al registrar el worker, al volver a la pestaña y al recuperar conexión. El usuario puede guardar los formularios abiertos antes de aceptar «Actualizar ahora». Al activar, se retiran únicamente las cachés con el prefijo de MyOutfit para ese alcance; IndexedDB permanece intacto. El modo offline requiere una primera carga completa.
 
 Para regenerar el manifiesto de caché después de modificar recursos:
 

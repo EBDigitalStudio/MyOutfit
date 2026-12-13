@@ -1,4 +1,4 @@
-const VERSION="4.0.0";
+const VERSION="4.0.1";
 const PREFIX='myoutfit:'+encodeURIComponent(self.registration.scope)+':';
 const CACHE=PREFIX+VERSION;
 const FILES=[
@@ -68,6 +68,7 @@ const FILES=[
   "js/services/history-service.js",
   "js/services/inventory-migrations.js",
   "js/services/inventory.js",
+  "js/services/migration-notice.js",
   "js/services/outfits-service.js",
   "js/services/preferences-service.js",
   "js/services/pwa.js",
