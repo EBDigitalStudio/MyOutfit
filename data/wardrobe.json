@@ -446,27 +446,27 @@
   },
   {
     "id": "S05",
-    "name": "Short azul marino",
+    "name": "Short azul marino clásico",
     "category": "shorts",
-    "subcategory": "elastic-shorts",
+    "subcategory": "chino",
     "brand": null,
-    "primaryColor": "#203653",
+    "primaryColor": "#293549",
     "secondaryColors": [],
     "colorFamily": "azul",
     "illustration": {
-      "model": "elastic-shorts",
-      "details": "Diseño casual aproximado",
-      "collarColor": "#203653",
-      "trimColor": null,
-      "sleeveTrim": false,
-      "logo": null,
+      "model": "chino",
+      "details": "Chino liso, cintura convencional, botón azul oscuro, cierre, presillas y bolsillos diagonales; encima de la rodilla.",
       "drawstring": false,
-      "texture": null,
-      "approximate": true
+      "approximate": false,
+      "buttons": true,
+      "pockets": true,
+      "buttonColor": "#172337",
+      "design": "classic-chino"
     },
     "compatibleStyles": [
       "Casual",
-      "Relajado"
+      "Smart casual",
+      "Verano"
     ],
     "compatibleOccasions": [
       "Día a día",
@@ -1221,6 +1221,700 @@
     ],
     "formality": 1,
     "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "S07",
+    "name": "Short azul marino texturizado",
+    "category": "shorts",
+    "subcategory": "chino",
+    "brand": null,
+    "primaryColor": "#30425C",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "engineColorFamily": "marino",
+    "illustration": {
+      "model": "chino",
+      "details": "Short azul marino texturizado",
+      "approximate": false,
+      "texture": "fine",
+      "buttonColor": "#A8ADB5",
+      "design": "textured-chino",
+      "drawstring": false,
+      "buttons": true,
+      "pockets": true
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Smart casual",
+      "Verano"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "R05",
+    "name": "Remera beige básica",
+    "category": "remeras",
+    "subcategory": "tee",
+    "brand": null,
+    "primaryColor": "#B5B1A3",
+    "secondaryColors": [],
+    "colorFamily": "beige",
+    "engineColorFamily": "beige",
+    "illustration": {
+      "model": "tee",
+      "details": "Remera beige básica",
+      "approximate": false,
+      "design": "beige-basic",
+      "collarColor": "#223047",
+      "sleeveTrim": false,
+      "sleeveType": "short",
+      "logo": ""
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Minimalista",
+      "Verano"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "CF01",
+    "name": "Camiseta crema del FC Barcelona",
+    "category": "camisetas",
+    "subcategory": "football-shirt",
+    "brand": null,
+    "primaryColor": "#D9D0AE",
+    "secondaryColors": [
+      "#171D29",
+      "#263C91"
+    ],
+    "colorFamily": "beige",
+    "engineColorFamily": "beige",
+    "illustration": {
+      "model": "football-shirt",
+      "details": "Camiseta crema del FC Barcelona",
+      "approximate": false,
+      "sleeveType": "short",
+      "collarColor": "#171D29",
+      "trimColor": "#263C91"
+    },
+    "compatibleStyles": [
+      "Casual deportivo",
+      "Urbano",
+      "Verano"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "CM01",
+    "name": "Camisa celeste manga corta",
+    "category": "camisas",
+    "subcategory": "short-shirt",
+    "brand": null,
+    "primaryColor": "#A2B0BA",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "engineColorFamily": "celeste",
+    "illustration": {
+      "model": "short-shirt",
+      "details": "Camisa celeste manga corta",
+      "approximate": false,
+      "sleeveType": "short",
+      "buttons": true,
+      "pockets": true,
+      "pattern": "plain",
+      "patternColor": "#D3DBDF",
+      "buttonColor": "#F8F7F2",
+      "checkedTrim": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Smart casual",
+      "Verano"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "CM02",
+    "name": "Camisa celeste manga larga con detalles",
+    "category": "camisas",
+    "subcategory": "long-shirt",
+    "brand": null,
+    "primaryColor": "#A5C1D3",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "engineColorFamily": "celeste",
+    "illustration": {
+      "model": "long-shirt",
+      "details": "Camisa celeste manga larga con detalles",
+      "approximate": false,
+      "sleeveType": "long",
+      "buttons": true,
+      "pockets": false,
+      "pattern": "plain",
+      "patternColor": "#D3DBDF",
+      "buttonColor": "#A5C1D3",
+      "checkedTrim": true
+    },
+    "compatibleStyles": [
+      "Casual elegante",
+      "Smart casual",
+      "Semiformal"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 3,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "CM03",
+    "name": "Camisa blanca manga larga",
+    "category": "camisas",
+    "subcategory": "long-shirt",
+    "brand": null,
+    "primaryColor": "#F8F7F2",
+    "secondaryColors": [],
+    "colorFamily": "blanco",
+    "engineColorFamily": "blanco",
+    "illustration": {
+      "model": "long-shirt",
+      "details": "Camisa blanca manga larga",
+      "approximate": false,
+      "sleeveType": "long",
+      "buttons": true,
+      "pockets": false,
+      "pattern": "plain",
+      "patternColor": "#D3DBDF",
+      "buttonColor": "#F8F7F2",
+      "checkedTrim": false
+    },
+    "compatibleStyles": [
+      "Smart casual",
+      "Semiformal",
+      "Formal"
+    ],
+    "compatibleOccasions": [
+      "Semiformal",
+      "Formal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 4,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "CM04",
+    "name": "Camisa azul marino estampada",
+    "category": "camisas",
+    "subcategory": "diamond-shirt",
+    "brand": null,
+    "primaryColor": "#253B5B",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "engineColorFamily": "marino",
+    "illustration": {
+      "model": "diamond-shirt",
+      "details": "Camisa azul marino estampada",
+      "approximate": false,
+      "sleeveType": "long",
+      "buttons": true,
+      "pockets": false,
+      "pattern": "diamonds",
+      "patternColor": "#879BB6",
+      "buttonColor": "#203752",
+      "checkedTrim": false
+    },
+    "compatibleStyles": [
+      "Smart casual",
+      "Semiformal"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 3,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "CM05",
+    "name": "Camisa celeste a rayas Old Navy",
+    "category": "camisas",
+    "subcategory": "striped-shirt",
+    "brand": "Old Navy",
+    "primaryColor": "#829EAE",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "engineColorFamily": "celeste",
+    "illustration": {
+      "model": "striped-shirt",
+      "details": "Camisa celeste a rayas Old Navy",
+      "approximate": false,
+      "sleeveType": "long",
+      "buttons": true,
+      "pockets": true,
+      "pattern": "stripes",
+      "patternColor": "#D3DBDF",
+      "buttonColor": "#F8F7F2",
+      "checkedTrim": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Smart casual",
+      "Semiformal"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 3,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "CM06",
+    "name": "Camisa azul marino lisa Marc Asher",
+    "category": "camisas",
+    "subcategory": "long-shirt",
+    "brand": "Marc Asher",
+    "primaryColor": "#203752",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "engineColorFamily": "marino",
+    "illustration": {
+      "model": "long-shirt",
+      "details": "Camisa azul marino lisa Marc Asher",
+      "approximate": false,
+      "sleeveType": "long",
+      "buttons": true,
+      "pockets": false,
+      "pattern": "plain",
+      "patternColor": "#D3DBDF",
+      "buttonColor": "#203752",
+      "checkedTrim": false
+    },
+    "compatibleStyles": [
+      "Smart casual",
+      "Semiformal",
+      "Formal"
+    ],
+    "compatibleOccasions": [
+      "Semiformal",
+      "Formal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 4,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "J04",
+    "name": "Jean azul índigo clásico",
+    "category": "jeans",
+    "subcategory": "jeans",
+    "brand": null,
+    "primaryColor": "#234367",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "engineColorFamily": "denim",
+    "illustration": {
+      "model": "jeans",
+      "details": "Jean azul índigo clásico",
+      "approximate": true,
+      "design": "denim",
+      "wash": true,
+      "seamColor": "#7E8891",
+      "buttons": true,
+      "pockets": true
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Smart casual"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 2,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "J05",
+    "name": "Jean azul oscuro Polo Club",
+    "category": "jeans",
+    "subcategory": "jeans",
+    "brand": "Polo Club",
+    "primaryColor": "#20364F",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "engineColorFamily": "denim",
+    "illustration": {
+      "model": "jeans",
+      "details": "Jean azul oscuro Polo Club",
+      "approximate": true,
+      "design": "denim",
+      "wash": false,
+      "seamColor": "#343F4C",
+      "buttons": true,
+      "pockets": true
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Smart casual"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 2,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null,
+    "size": "30 × 30"
+  },
+  {
+    "id": "J06",
+    "name": "Jean negro liso",
+    "category": "jeans",
+    "subcategory": "jeans",
+    "brand": null,
+    "primaryColor": "#191C20",
+    "secondaryColors": [],
+    "colorFamily": "negro",
+    "engineColorFamily": "negro",
+    "illustration": {
+      "model": "jeans",
+      "details": "Jean negro liso",
+      "approximate": true,
+      "design": "denim",
+      "wash": false,
+      "seamColor": "#343F4C",
+      "buttons": true,
+      "pockets": true
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Smart casual",
+      "Urbano"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 2,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "SC01",
+    "name": "Saco negro de vestir",
+    "category": "sacos",
+    "subcategory": "blazer",
+    "brand": null,
+    "primaryColor": "#222225",
+    "secondaryColors": [],
+    "colorFamily": "negro",
+    "engineColorFamily": "negro",
+    "illustration": {
+      "model": "blazer",
+      "details": "Saco negro de vestir; modelo provisional editable, sin marca confirmada.",
+      "approximate": true,
+      "buttons": true,
+      "pockets": true,
+      "buttonCount": 2
+    },
+    "compatibleStyles": [
+      "Formal",
+      "Semiformal"
+    ],
+    "compatibleOccasions": [
+      "Semiformal",
+      "Formal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 5,
+    "thermalComfort": "Abrigo",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null,
+    "suitId": "TRAJE01",
+    "layer": "outer"
+  },
+  {
+    "id": "PV01",
+    "name": "Pantalón de vestir negro",
+    "category": "pantalones",
+    "subcategory": "dress-trousers",
+    "brand": null,
+    "primaryColor": "#222225",
+    "secondaryColors": [],
+    "colorFamily": "negro",
+    "engineColorFamily": "negro",
+    "illustration": {
+      "model": "dress-trousers",
+      "details": "Pantalón de vestir negro; modelo provisional editable, sin marca confirmada.",
+      "approximate": true,
+      "buttons": true,
+      "pockets": true,
+      "buttonCount": 2
+    },
+    "compatibleStyles": [
+      "Formal",
+      "Semiformal"
+    ],
+    "compatibleOccasions": [
+      "Semiformal",
+      "Formal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 5,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null,
+    "suitId": "TRAJE01",
+    "layer": "bottom"
+  },
+  {
+    "id": "C08",
+    "name": "Zapato marrón casual con cordones",
+    "category": "calzados",
+    "subcategory": "moc-shoe",
+    "brand": null,
+    "primaryColor": "#49382F",
+    "secondaryColors": [
+      "#B7A185"
+    ],
+    "colorFamily": "marrón",
+    "engineColorFamily": "chocolate",
+    "illustration": {
+      "model": "moc-shoe",
+      "details": "Zapato marrón casual con cordones",
+      "approximate": false,
+      "laceColor": "#49382F",
+      "seamColor": "#B7A185",
+      "soleColor": "#8C8575",
+      "laces": true
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Smart casual",
+      "Semiformal relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 3,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "C09",
+    "name": "Sandalias marrón oliva",
+    "category": "calzados",
+    "subcategory": "sandals",
+    "brand": null,
+    "primaryColor": "#595448",
+    "secondaryColors": [
+      "#78634E",
+      "#E87C3D"
+    ],
+    "colorFamily": "oliva",
+    "engineColorFamily": "oliva",
+    "illustration": {
+      "model": "sandals",
+      "details": "Sandalias marrón oliva",
+      "approximate": false,
+      "soleColor": "#232323",
+      "insoleColor": "#78634E",
+      "trimColor": "#E87C3D",
+      "seamColor": "#D4C6AF"
+    },
+    "compatibleStyles": [
+      "Verano",
+      "Casual relajado",
+      "Informal"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "C10",
+    "name": "Zapato Derby negro",
+    "category": "calzados",
+    "subcategory": "derby",
+    "brand": null,
+    "primaryColor": "#171719",
+    "secondaryColors": [],
+    "colorFamily": "negro",
+    "engineColorFamily": "negro",
+    "illustration": {
+      "model": "derby",
+      "details": "Zapato Derby negro",
+      "approximate": true,
+      "laceColor": "#171719",
+      "soleColor": "#171719",
+      "laces": true
+    },
+    "compatibleStyles": [
+      "Formal",
+      "Semiformal"
+    ],
+    "compatibleOccasions": [
+      "Semiformal",
+      "Formal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 5,
+    "thermalComfort": "Media",
     "quantity": null,
     "availableQuantity": null,
     "status": "available",

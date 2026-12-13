@@ -1,0 +1,314 @@
+[
+  {
+    "number": "01",
+    "top": "R03",
+    "bottom": "S02",
+    "shoes": "C05"
+  },
+  {
+    "number": "02",
+    "top": "R01",
+    "bottom": "S03",
+    "shoes": "C05"
+  },
+  {
+    "number": "03",
+    "top": "R02",
+    "bottom": "S02",
+    "shoes": "C03"
+  },
+  {
+    "number": "04",
+    "top": "R04",
+    "bottom": "S05",
+    "shoes": "C05"
+  },
+  {
+    "number": "05",
+    "top": "R01",
+    "bottom": "S01",
+    "shoes": "C05"
+  },
+  {
+    "number": "06",
+    "top": "R02",
+    "bottom": "S04",
+    "shoes": "C01"
+  },
+  {
+    "number": "07",
+    "top": "R04",
+    "bottom": "S03",
+    "shoes": "C05"
+  },
+  {
+    "number": "08",
+    "top": "R03",
+    "bottom": "S04",
+    "shoes": "C04"
+  },
+  {
+    "number": "09",
+    "top": "R04",
+    "bottom": "J01",
+    "shoes": "C05"
+  },
+  {
+    "number": "10",
+    "top": "R01",
+    "bottom": "J03",
+    "shoes": "C05"
+  },
+  {
+    "number": "11",
+    "top": "R03",
+    "bottom": "J02",
+    "shoes": "C05"
+  },
+  {
+    "number": "12",
+    "top": "R02",
+    "bottom": "J02",
+    "shoes": "C03"
+  },
+  {
+    "number": "13",
+    "top": "R01",
+    "bottom": "J02",
+    "shoes": "C02"
+  },
+  {
+    "number": "14",
+    "top": "R03",
+    "bottom": "J01",
+    "shoes": "C05"
+  },
+  {
+    "number": "15",
+    "top": "R04",
+    "bottom": "J02",
+    "shoes": "C03"
+  },
+  {
+    "number": "16",
+    "top": "R02",
+    "bottom": "J03",
+    "shoes": "C01"
+  },
+  {
+    "number": "17",
+    "top": "R01",
+    "bottom": "P01",
+    "shoes": "C05"
+  },
+  {
+    "number": "18",
+    "top": "R04",
+    "bottom": "P01",
+    "shoes": "C05"
+  },
+  {
+    "number": "19",
+    "top": "R01",
+    "bottom": "P02",
+    "shoes": "C03"
+  },
+  {
+    "number": "20",
+    "top": "R03",
+    "bottom": "P02",
+    "shoes": "C05"
+  },
+  {
+    "number": "21",
+    "top": "R02",
+    "bottom": "P02",
+    "shoes": "C01"
+  },
+  {
+    "number": "22",
+    "top": "R01",
+    "bottom": "P01",
+    "shoes": "C02"
+  },
+  {
+    "number": "23",
+    "top": "R04",
+    "bottom": "P02",
+    "shoes": "C05"
+  },
+  {
+    "number": "24",
+    "top": "R01",
+    "bottom": "P02",
+    "shoes": "C04"
+  },
+  {
+    "number": "25",
+    "top": "PL01",
+    "bottom": "S05",
+    "shoes": "C05"
+  },
+  {
+    "number": "26",
+    "top": "PL01",
+    "bottom": "J02",
+    "shoes": "C03"
+  },
+  {
+    "number": "27",
+    "top": "PL02",
+    "bottom": "S02",
+    "shoes": "C05"
+  },
+  {
+    "number": "28",
+    "top": "PL02",
+    "bottom": "J02",
+    "shoes": "C03"
+  },
+  {
+    "number": "29",
+    "top": "PL03",
+    "bottom": "S01",
+    "shoes": "C03"
+  },
+  {
+    "number": "30",
+    "top": "PL03",
+    "bottom": "S04",
+    "shoes": "C01"
+  },
+  {
+    "number": "31",
+    "top": "PL04",
+    "bottom": "S05",
+    "shoes": "C05"
+  },
+  {
+    "number": "32",
+    "top": "PL04",
+    "bottom": "J03",
+    "shoes": "C05"
+  },
+  {
+    "number": "33",
+    "top": "PL05",
+    "bottom": "S02",
+    "shoes": "C05"
+  },
+  {
+    "number": "34",
+    "top": "PL05",
+    "bottom": "P02",
+    "shoes": "C04"
+  },
+  {
+    "number": "35",
+    "top": "PL06",
+    "bottom": "S03",
+    "shoes": "C05"
+  },
+  {
+    "number": "36",
+    "top": "PL06",
+    "bottom": "J03",
+    "shoes": "C03"
+  },
+  {
+    "number": "37",
+    "top": "PL07",
+    "bottom": "S02",
+    "shoes": "C05"
+  },
+  {
+    "number": "38",
+    "top": "PL07",
+    "bottom": "J01",
+    "shoes": "C05"
+  },
+  {
+    "number": "39",
+    "top": "PL08",
+    "bottom": "S03",
+    "shoes": "C04"
+  },
+  {
+    "number": "40",
+    "top": "PL08",
+    "bottom": "J02",
+    "shoes": "C02"
+  },
+  {
+    "number": "41",
+    "top": "PL09",
+    "bottom": "S05",
+    "shoes": "C03"
+  },
+  {
+    "number": "42",
+    "top": "PL09",
+    "bottom": "P02",
+    "shoes": "C05"
+  },
+  {
+    "number": "43",
+    "top": "R01",
+    "bottom": "S06",
+    "shoes": "C02"
+  },
+  {
+    "number": "44",
+    "top": "R02",
+    "bottom": "S06",
+    "shoes": "C01"
+  },
+  {
+    "number": "45",
+    "top": "R04",
+    "bottom": "S06",
+    "shoes": "C05"
+  },
+  {
+    "number": "46",
+    "top": "PL01",
+    "bottom": "S06",
+    "shoes": "C04"
+  },
+  {
+    "number": "47",
+    "top": "PL10",
+    "bottom": "S02",
+    "shoes": "C03"
+  },
+  {
+    "number": "48",
+    "top": "PL10",
+    "bottom": "S05",
+    "shoes": "C05"
+  },
+  {
+    "number": "49",
+    "top": "PL10",
+    "bottom": "J01",
+    "shoes": "C03"
+  },
+  {
+    "number": "50",
+    "top": "PL10",
+    "bottom": "J02",
+    "shoes": "C05"
+  },
+  {
+    "number": "51",
+    "top": "PL10",
+    "bottom": "S04",
+    "shoes": "C01"
+  },
+  {
+    "number": "52",
+    "top": "PL10",
+    "bottom": "P02",
+    "shoes": "C05"
+  }
+]

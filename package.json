@@ -1,1 +1,16 @@
-{"name":"myoutfit","version":"3.0.0","private":true,"type":"module","scripts":{"start":"node tools/server.js","test":"node --test tests/*.test.js","test:browser":"node tests/browser-check.js","test:production":"node tests/production-check.js","test:responsive":"node tests/responsive-check.js","prepare:offline":"node tools/build-sw.js"}}
+{
+  "name": "myoutfit",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/server.js",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tests/browser-check.js",
+    "test:production": "node tests/production-check.js",
+    "test:responsive": "node tests/responsive-check.js",
+    "prepare:offline": "node tools/build-sw.js",
+    "test:phase1": "node tests/phase1-browser.js",
+    "test:phase2": "node tests/phase2-browser.js"
+  }
+}

@@ -7,7 +7,7 @@ import { evaluateOutfit, classification } from '../js/engine/scoring.js';
 import { styleProfile } from '../js/engine/style-compatibility.js';
 import { familyOf, colorPair } from '../js/engine/color-compatibility.js';
 import { explainOutfit } from '../js/engine/explanations.js';
-const read=async file=>JSON.parse(await readFile(new URL(`../data/${file}`,import.meta.url),'utf8'));
+const read=async file=>JSON.parse(await readFile(new URL(`${file==='wardrobe.json'?'./fixtures/wardrobe-v3.json':file==='curated-outfits.json'?'./fixtures/curated-v3.json':'../data/'+file}`,import.meta.url),'utf8'));
 const [items,curated,rules]=await Promise.all(['wardrobe.json','curated-outfits.json','compatibility-rules.json'].map(read));
 const generate=(filters={})=>generateOutfits(items,curated,rules,{minScore:0,...filters});
 const all=generate();

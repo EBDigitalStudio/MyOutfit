@@ -23,5 +23,5 @@ export function bindStatistics(){
  section.querySelectorAll('input').forEach(input=>input.addEventListener('change',draw));draw();
 }
 export function renderStatistics(items) {
- return `<div class="page-heading"><p class="eyebrow">UNA MIRADA A TU GUARDARROPA</p><h1>Tu estilo, en números.</h1><p>Un resumen real de las variantes que tenés registradas.</p></div>${inventorySummary(items)}<section class="panel"><h2>Distribución por categoría</h2>${distribution(items)}</section><p class="notice">Las combinaciones teóricas se calculan como prendas superiores × inferiores × calzados. No representan recomendaciones ni consideran compatibilidad. Las estadísticas de uso estarán disponibles cuando exista un historial.</p>`;
+ return `<div class="page-heading"><p class="eyebrow">UNA MIRADA A TU GUARDARROPA</p><h1>Tu estilo, en números.</h1><p>Un resumen real de las variantes que tenés registradas.</p></div>${inventorySummary(items)}<section class="panel"><h2>Distribución por categoría</h2>${distribution(items)}</section><p class="notice">Las combinaciones teóricas cuentan estructuras válidas de tres o cuatro prendas, con saco opcional y coherencia básica. No equivalen a recomendaciones compatibles: estilo, ocasión, clima, disponibilidad y mínimo se aplican en el generador.</p>`;
 }

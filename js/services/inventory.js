@@ -1,3 +1,4 @@
+import { theoreticalCombinations } from '../engine/outfit-structure.js';
 import { categories } from '../config.js';
 import { normalize } from '../utils/html.js';
 export function validateInventory(items) {
@@ -16,9 +17,9 @@ export async function loadInventory() {
 }
 export function summarize(items) {
   const counts = Object.fromEntries(Object.keys(categories).map(key => [key, items.filter(item => item.category === key).length]));
-  return { counts, total: items.length, combinations: (counts.remeras + counts.polos) * (counts.jeans + counts.shorts + counts.joggers) * counts.calzados };
+  return { counts, total: items.length, combinations: theoreticalCombinations(items) };
 }
 export function filterInventory(items, { query = '', category = '', color = '', sort = 'category' } = {}) {
-  return items.filter(item => (!category || item.category === category) && (!color || item.colorFamily === color) && normalize([item.id, item.name, item.brand || '', item.colorFamily, item.primaryColor, ...item.secondaryColors].join(' ')).includes(normalize(query.trim())))
+  return items.filter(item => (!category || item.category === category) && (!color || item.colorFamily === color) && normalize([item.id, item.name, item.brand || '', item.subcategory, categories[item.category], ...(item.compatibleStyles || []), item.suitId || '', item.colorFamily, item.primaryColor, ...item.secondaryColors].join(' ')).includes(normalize(query.trim())))
     .sort((a, b) => sort === 'name' ? a.name.localeCompare(b.name, 'es') : Object.keys(categories).indexOf(a.category) - Object.keys(categories).indexOf(b.category) || a.id.localeCompare(b.id));
 }

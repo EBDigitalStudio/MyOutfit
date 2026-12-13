@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 4,
   "weights": {
     "color": 40,
     "occasion": 25,
@@ -352,7 +352,9 @@
     "Urbano",
     "Deportivo",
     "Náutico",
-    "Tonos tierra"
+    "Tonos tierra",
+    "Smart casual",
+    "Formal"
   ],
   "modelStyles": {
     "tee": [
@@ -362,7 +364,9 @@
       94,
       92,
       76,
-      75
+      75,
+      69,
+      69
     ],
     "trim-tee": [
       94,
@@ -371,7 +375,9 @@
       82,
       76,
       85,
-      90
+      90,
+      94,
+      94
     ],
     "polo": [
       91,
@@ -380,7 +386,9 @@
       66,
       48,
       93,
-      80
+      80,
+      98,
+      98
     ],
     "jeans": [
       96,
@@ -389,7 +397,9 @@
       92,
       40,
       74,
-      72
+      72,
+      91,
+      91
     ],
     "slim": [
       95,
@@ -398,7 +408,9 @@
       91,
       38,
       78,
-      72
+      72,
+      88,
+      88
     ],
     "chino": [
       96,
@@ -407,7 +419,9 @@
       65,
       43,
       98,
-      96
+      96,
+      98,
+      98
     ],
     "elastic-shorts": [
       96,
@@ -416,7 +430,9 @@
       81,
       79,
       80,
-      84
+      84,
+      70,
+      70
     ],
     "sport-shorts": [
       80,
@@ -425,7 +441,9 @@
       86,
       99,
       40,
-      40
+      40,
+      32,
+      32
     ],
     "cargo": [
       88,
@@ -434,7 +452,9 @@
       99,
       76,
       45,
-      94
+      94,
+      61,
+      61
     ],
     "sport-shoe": [
       88,
@@ -443,7 +463,9 @@
       94,
       97,
       65,
-      52
+      52,
+      48,
+      48
     ],
     "casual-shoe": [
       98,
@@ -452,7 +474,9 @@
       91,
       68,
       96,
-      85
+      85,
+      97,
+      97
     ],
     "retro-shoe": [
       98,
@@ -461,7 +485,119 @@
       91,
       65,
       97,
+      91,
+      98,
+      98
+    ],
+    "short-shirt": [
+      91,
+      98,
+      88,
+      66,
+      48,
+      93,
+      80,
+      98,
+      98
+    ],
+    "long-shirt": [
+      91,
+      98,
+      88,
+      66,
+      48,
+      93,
+      80,
+      98,
+      98
+    ],
+    "striped-shirt": [
+      91,
+      98,
+      88,
+      66,
+      48,
+      93,
+      80,
+      98,
+      98
+    ],
+    "diamond-shirt": [
+      91,
+      98,
+      88,
+      66,
+      48,
+      93,
+      80,
+      98,
+      98
+    ],
+    "football-shirt": [
+      96,
+      15,
+      96,
+      94,
+      92,
+      76,
+      75,
+      15,
+      15
+    ],
+    "blazer": [
+      91,
+      98,
+      88,
+      66,
+      48,
+      93,
+      80,
+      98,
+      98
+    ],
+    "dress-trousers": [
+      96,
+      91,
+      91,
+      92,
+      40,
+      74,
+      72,
+      91,
       91
+    ],
+    "moc-shoe": [
+      98,
+      97,
+      95,
+      91,
+      68,
+      96,
+      85,
+      97,
+      97
+    ],
+    "derby": [
+      98,
+      97,
+      95,
+      91,
+      68,
+      96,
+      85,
+      97,
+      97
+    ],
+    "sandals": [
+      98,
+      15,
+      95,
+      91,
+      68,
+      96,
+      85,
+      15,
+      15
     ]
   },
   "garmentStyleOverrides": {
@@ -475,42 +611,50 @@
   },
   "occasions": {
     "Universidad": {
-      "Casual": 0.6,
-      "Minimalista": 0.4
+      "Casual": 1
     },
     "Cine": {
-      "Casual": 0.7,
-      "Casual elegante": 0.3
+      "Casual": 1
     },
     "Cita": {
-      "Casual elegante": 0.75,
-      "Casual": 0.25
+      "Smart casual": 1
     },
     "Restaurante": {
       "Casual elegante": 0.8,
       "Casual": 0.2
     },
     "Paseo": {
-      "Casual": 0.8,
-      "Deportivo": 0.2
+      "Casual": 1
     },
     "Salida con amigos": {
-      "Casual": 0.6,
-      "Urbano": 0.4
+      "Casual": 1
     },
     "Fiesta informal": {
-      "Casual elegante": 0.5,
-      "Urbano": 0.5
+      "Casual": 1
     },
     "Reunión familiar": {
-      "Casual": 0.5,
-      "Casual elegante": 0.5
+      "Casual": 1
     },
     "Actividad deportiva": {
       "Deportivo": 1
     },
     "Uso cotidiano": {
       "Casual": 1
+    },
+    "Evento": {
+      "Smart casual": 1
+    },
+    "Evento formal": {
+      "Formal": 1
+    },
+    "Evento informal": {
+      "Smart casual": 1
+    },
+    "Cena": {
+      "Smart casual": 1
+    },
+    "Oficina": {
+      "Smart casual": 1
     }
   },
   "climates": {
@@ -520,7 +664,11 @@
       "jeans": 47,
       "shorts": 99,
       "joggers": 53,
-      "calzados": 82
+      "calzados": 82,
+      "camisetas": 97,
+      "camisas": 87,
+      "pantalones": 47,
+      "sacos": 53
     },
     "Cálido": {
       "remeras": 95,
@@ -528,7 +676,11 @@
       "jeans": 75,
       "shorts": 98,
       "joggers": 76,
-      "calzados": 88
+      "calzados": 88,
+      "camisetas": 95,
+      "camisas": 95,
+      "pantalones": 75,
+      "sacos": 76
     },
     "Templado": {
       "remeras": 90,
@@ -536,7 +688,11 @@
       "jeans": 97,
       "shorts": 83,
       "joggers": 96,
-      "calzados": 93
+      "calzados": 93,
+      "camisetas": 90,
+      "camisas": 94,
+      "pantalones": 97,
+      "sacos": 96
     },
     "Fresco": {
       "remeras": 67,
@@ -544,7 +700,11 @@
       "jeans": 97,
       "shorts": 42,
       "joggers": 97,
-      "calzados": 90
+      "calzados": 90,
+      "camisetas": 67,
+      "camisas": 69,
+      "pantalones": 97,
+      "sacos": 97
     }
   },
   "hours": [

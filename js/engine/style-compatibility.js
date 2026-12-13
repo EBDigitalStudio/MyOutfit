@@ -1,3 +1,4 @@
+import { mainStyleScore } from './context-rules.js';
 import { clamp, familyOf } from './color-compatibility.js';
 export function styleProfile(item,rules) {
  const values=rules.modelStyles[item.illustration.model] || rules.styles.map(()=>75);
@@ -9,10 +10,11 @@ export function styleProfile(item,rules) {
  return {...profile,...rules.garmentStyleOverrides[item.id]};
 }
 export function styleCompatibility(outfit,style,rules) {
+ const main=mainStyleScore(outfit,style);if(main!==null)return main;
  const profiles=Object.values(outfit).map(item=>styleProfile(item,rules));
  const values=profiles.map(profile=>profile[style]??75);
  // Una prenda muy distante del estilo reduce suavemente la coherencia conjunta.
- return clamp(values.reduce((sum,n)=>sum+n,0)/3-(Math.max(...values)-Math.min(...values))*.08);
+ return clamp(values.reduce((sum,n)=>sum+n,0)/values.length-(Math.max(...values)-Math.min(...values))*.08);
 }
 export function rankStyles(outfit,rules) {
  return rules.styles.map(name=>({name,score:styleCompatibility(outfit,name,rules)})).sort((a,b)=>b.score-a.score || a.name.localeCompare(b.name,'es'));

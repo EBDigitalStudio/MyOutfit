@@ -1,7 +1,9 @@
+import { detailedGarmentSVG, detailedModels } from './detailed-illustration.js';
 import { escapeHTML, safeColor } from '../utils/html.js';
 import { customGarmentSVG } from './custom-illustration.js';
 let sequence = 0;
 export function garmentSVG(garment) {
+ if(detailedModels.includes(garment.illustration.model)||garment.illustration.design)return detailedGarmentSVG(garment);
   if(garment.illustration.customized)return customGarmentSVG(garment);
   const { illustration: info } = garment;
   const color = safeColor(garment.primaryColor);

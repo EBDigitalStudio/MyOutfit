@@ -25,5 +25,6 @@ export function colorPair(a,b,rules) {
 }
 export function colorCompatibility(outfit,rules,isOriginal=false) {
  const pairs=[[outfit.top,outfit.bottom],[outfit.top,outfit.shoes],[outfit.bottom,outfit.shoes]].map(([a,b])=>colorPair(a,b,rules));
+ if(outfit.outer){const outerPairs=[outfit.top,outfit.bottom,outfit.shoes].map(item=>colorPair(outfit.outer,item,rules));const base=pairs.reduce((sum,pair,i)=>sum+pair.score*rules.color.pairWeights[i],0);return {score:clamp(base*.65+outerPairs.reduce((sum,p)=>sum+p.score,0)/3*.35),pairs:[...pairs,...outerPairs]};}
  return {score:clamp(pairs.reduce((sum,pair,i)=>sum+pair.score*rules.color.pairWeights[i],0)+(isOriginal?rules.color.originalReferenceBonus:0)),pairs};
 }

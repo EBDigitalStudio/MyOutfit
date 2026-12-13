@@ -29,6 +29,7 @@ try {
   const recommendation=route==='inicio'?generateOutfits(items,curated,rules,{...state.settings,history:state.history,preferences:state.preferences}).results[0]:null;
   const views={inicio:()=>renderHome(activeItems,recommendation,state.settings.name),guardarropa:()=>renderWardrobe(items,params),generador:renderGenerator,favoritos:renderFavorites,historial:renderHistory,estadisticas:()=>renderStatistics(activeItems),configuracion:()=>renderSettings(theme)};
   main.innerHTML=views[route]();
+  if(state.inventoryConflicts?.length){const notice=document.createElement('aside');notice.className='panel';notice.setAttribute('role','status');notice.textContent='Actualización del guardarropa: se corrigió S05 y se conservó tu diseño anterior. Exportá una copia JSON desde Configuración para conservar también ese diseño.';main.prepend(notice);}
   if(route==='guardarropa') bindWardrobe(items,params);
   if(route==='generador') bindGenerator({items,curated,rules},refresh?new URLSearchParams():params);
   if(route==='favoritos') bindFavorites({rules,curated});

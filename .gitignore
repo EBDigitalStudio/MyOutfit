@@ -1,0 +1,8 @@
+.test-tools/
+test-results/
+playwright-report/
+node_modules/
+/myoutfit-*.json
+*.log
+.DS_Store
+Thumbs.db

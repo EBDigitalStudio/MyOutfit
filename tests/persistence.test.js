@@ -9,7 +9,7 @@ import { generateOutfits } from '../js/engine/outfit-generator.js';
 import { evaluateOutfit } from '../js/engine/scoring.js';
 import { outfitKey } from '../js/services/wardrobe-service.js';
 import { customGarmentSVG } from '../js/components/custom-illustration.js';
-const load=async file=>JSON.parse(await readFile(new URL(`../data/${file}`,import.meta.url),'utf8'));
+const load=async file=>JSON.parse(await readFile(new URL(`${file==='wardrobe.json'?'./fixtures/wardrobe-v3.json':file==='curated-outfits.json'?'./fixtures/curated-v3.json':'../data/'+file}`,import.meta.url),'utf8'));
 const [items,curated,rules]=await Promise.all(['wardrobe.json','curated-outfits.json','compatibility-rules.json'].map(load));
 const state=initialState(items),garments={top:items.find(x=>x.id==='R01'),bottom:items.find(x=>x.id==='S02'),shoes:items.find(x=>x.id==='C05')};
 const outfit={key:outfitKey(garments),ids:{top:'R01',bottom:'S02',shoes:'C05'},snapshot:garments};

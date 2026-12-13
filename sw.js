@@ -1,4 +1,4 @@
-const VERSION="3.0.0";
+const VERSION="4.0.0";
 const PREFIX='myoutfit:'+encodeURIComponent(self.registration.scope)+':';
 const CACHE=PREFIX+VERSION;
 const FILES=[
@@ -8,6 +8,7 @@ const FILES=[
   "assets/icons/icon-512.png",
   "assets/icons/icon-maskable-512.png",
   "assets/icons/logo.svg",
+  "css/advanced.css",
   "css/base.css",
   "css/components.css",
   "css/generator.css",
@@ -24,6 +25,7 @@ const FILES=[
   "js/components/color-picker.js",
   "js/components/confirmation-modal.js",
   "js/components/custom-illustration.js",
+  "js/components/detailed-illustration.js",
   "js/components/dialog.js",
   "js/components/filter-panel.js",
   "js/components/form-fields.js",
@@ -43,10 +45,12 @@ const FILES=[
   "js/config.js",
   "js/engine/climate-rules.js",
   "js/engine/color-compatibility.js",
+  "js/engine/context-rules.js",
   "js/engine/explanations.js",
   "js/engine/filters.js",
   "js/engine/occasion-rules.js",
   "js/engine/outfit-generator.js",
+  "js/engine/outfit-structure.js",
   "js/engine/scoring.js",
   "js/engine/style-compatibility.js",
   "js/pages/favorites.js",
@@ -62,6 +66,7 @@ const FILES=[
   "js/services/favorites-service.js",
   "js/services/garments-service.js",
   "js/services/history-service.js",
+  "js/services/inventory-migrations.js",
   "js/services/inventory.js",
   "js/services/outfits-service.js",
   "js/services/preferences-service.js",

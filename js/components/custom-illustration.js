@@ -1,6 +1,8 @@
+import { detailedGarmentSVG, detailedModels } from './detailed-illustration.js';
 import { safeColor as c, escapeHTML as e } from '../utils/html.js';
 let sequence=0;
 export function customGarmentSVG(item){
+ if(detailedModels.includes(item.illustration.model)||item.illustration.design)return detailedGarmentSVG(item);
  const v=item.illustration,fill=c(item.primaryColor),secondary=c(item.secondaryColors[0]||'#FFFFFF'),seam=c(v.seamColor||'#808080');
  const stroke=v.seams===false?'none':seam,uid=`custom-${++sequence}`;
  let art='';
