@@ -1,0 +1,5 @@
+import { outfitKey, slots } from './wardrobe-service.js';
+import { evaluateOutfit } from '../engine/scoring.js';
+export function snapshotOutfit(result){return {key:outfitKey(result.garments),ids:Object.fromEntries(Object.entries(result.garments).map(([slot,item])=>[slot,item.id])),snapshot:structuredClone(result.garments)};}
+export function resolveOutfit(record,items,{historical=false}={}){return Object.fromEntries(['top','bottom','shoes'].map(slot=>[slot,historical?record.snapshot[slot]:items.find(item=>item.id===record.ids[slot]&&slots[slot].includes(item.category))||record.snapshot[slot]]));}
+export function evaluateSaved(record,state,rules,curated){const garments=resolveOutfit(record,state.items);const original=curated.find(row=>outfitKey(row)===record.key);return {key:record.key,garments,originalNumber:original?.number||null,...evaluateOutfit(garments,{...state.settings,preferences:state.preferences},rules,Boolean(original)),missing:Object.values(record.ids).some(id=>!state.items.some(item=>item.id===id))};}

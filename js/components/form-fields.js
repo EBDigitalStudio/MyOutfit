@@ -1,0 +1,5 @@
+import { escapeHTML as e } from '../utils/html.js';
+export const field=(name,label,value='',type='text',attrs='')=>`<label class="editor-field"><span>${e(label)}</span><input name="${name}" type="${type}" value="${e(value??'')}" ${attrs}></label>`;
+export const selectField=(name,label,options,value)=>`<label class="editor-field"><span>${e(label)}</span><select name="${name}">${options.map(option=>{const [key,label]=Array.isArray(option)?option:[option,option];return `<option value="${e(key)}" ${key===value?'selected':''}>${e(label)}</option>`;}).join('')}</select></label>`;
+export const checkField=(name,label,value)=>`<label class="check-field"><input type="checkbox" name="${name}" ${value?'checked':''}>${e(label)}</label>`;
+export const multiField=(name,label,options,values=[])=>`<fieldset class="tag-fields"><legend>${e(label)}</legend>${[...new Set([...options,...values])].map(value=>`<label><input type="checkbox" name="${name}" value="${e(value)}" ${values.includes(value)?'checked':''}>${e(value)}</label>`).join('')}</fieldset>`;

@@ -1,0 +1,46 @@
+@media(min-width:1500px){.garment-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.featured-outfit{grid-template-columns:1fr 1fr}.outfit-composition{max-width:570px}.outfit-copy{padding:40px 48px}.outfit-copy h2{font-size:54px}.outfit-composition{min-height:420px}}
+@media(max-width:1200px){:root{--sidebar:215px}.sidebar{padding:30px 14px 18px}main{padding:30px 28px}.topbar{padding:0 28px}.garment-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.quick-card{gap:9px;padding:16px 12px}.quick-card small{font-size:8px}.quick-icon{width:30px;height:34px}.personal-label{display:none}.outfit-copy{padding:30px 26px}.outfit-copy h2{font-size:42px}.summary-card{padding:20px 16px;gap:12px}.summary-icon{width:38px;height:38px}.catalog-toolbar{flex-wrap:wrap}.search-field{flex-basis:100%}.select-field{flex:1}.home-lower{grid-template-columns:1.2fr 1fr}.style-note{padding:25px}.style-note h2{font-size:27px}.page-footer{padding:20px 28px}}
+@media(max-width:900px){:root{--sidebar:190px}.brand{font-size:25px}.brand-tagline{font-size:8px;margin-left:39px}.nav-link{font-size:11px;gap:9px;padding:12px 8px}.nav-new{display:none}main{padding:28px 24px}.topbar{height:72px;padding:0 24px}.home-lower{grid-template-columns:1fr}.style-note h2 br{display:none}.quick-links{gap:9px}.quick-card{flex-wrap:wrap}.quick-card>div{width:100%;order:2}.quick-card>.icon{margin-left:auto}.summary-card{padding:18px 12px;gap:8px}.summary-icon{display:none}.outfit-copy h2{font-size:39px}.outfit-copy{padding:26px 22px}.outfit-composition{min-height:365px}.outfit-piece{width:65%}.piece-0{left:-8%;top:10%}.piece-1{right:-4%;top:35%}.piece-2{left:-5%;bottom:7%;width:60%}.outfit-caption{font-size:6px;right:12px}.generator-layout{grid-template-columns:1fr}.garment-grid{gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}.section-title h2{font-size:21px}.page-footer{flex-direction:column;gap:2px}}
+@media(max-width:700px){.sidebar{display:none}.app-shell{margin-left:0}.topbar{height:calc(68px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 20px 0}.topbar-label{display:none}.mobile-brand{display:block;font-size:26px;font-weight:650;letter-spacing:-1.2px;color:var(--primary)}.mobile-brand>span{font-size:11px;vertical-align:super;margin-left:3px}.header-actions{gap:3px}.header-actions .avatar{margin-left:8px;width:32px;height:32px}.bottom-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:var(--surface);border-top:1px solid var(--border);padding:8px max(8px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));z-index:30;justify-content:space-around}.bottom-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--muted);min-height:45px;flex:1;font-size:9px;position:relative}.bottom-nav a[aria-current]{color:var(--primary);font-weight:700}.bottom-nav a[aria-current]:before{content:'';position:absolute;top:-8px;width:26px;height:3px;background:var(--primary);border-radius:0 0 3px 3px}main{padding:27px 20px 30px;min-height:calc(100dvh - 230px)}h1{font-size:33px;letter-spacing:-1px}.page-heading{margin-bottom:24px}.page-heading .eyebrow{font-size:8px;letter-spacing:1.7px}.page-heading p:last-child{font-size:12px}.featured-outfit{min-height:345px;border-radius:16px;grid-template-columns:1fr 1fr}.outfit-copy{padding:24px 0 23px 22px}.outfit-copy h2{font-size:38px;margin-top:17px}.pill{font-size:6px;gap:5px;letter-spacing:1px}.outfit-copy p{font-size:9px;line-height:1.8}.outfit-copy .button{font-size:9px;padding:10px 11px;gap:5px;min-height:42px}.outfit-copy .button .icon{width:15px}.outfit-copy small{font-size:6px;max-width:145px}.outfit-composition{min-height:345px}.piece-0{width:92%;left:-11%;top:7%}.piece-1{width:82%;right:-6%;top:37%}.piece-2{width:82%;left:-16%;bottom:5%}.outfit-piece>span{font-size:6px;padding:2px 5px}.outfit-caption{display:none}.outfit-composition:before{width:190px;height:240px}.quick-links{gap:8px;margin-top:14px}.quick-card{padding:13px 10px;gap:9px;border-radius:10px}.quick-icon{background:transparent;width:24px;height:24px}.quick-card>.icon{width:12px}.quick-card strong{font-size:10px}.quick-card small{display:none}.section-title{margin-top:29px;gap:10px}.section-title .eyebrow{font-size:7px;letter-spacing:1px}.section-title h2{font-size:19px;letter-spacing:-.5px}.section-title .text-link{font-size:9px;gap:5px;white-space:nowrap}.summary-grid{gap:8px;margin-bottom:17px}.summary-card{padding:17px 10px}.summary-card strong{font-size:25px}.summary-card div>span{font-size:8px;line-height:1.5}.home-lower{gap:16px}.panel{padding:21px 18px;border-radius:14px}.panel h3{font-size:13px}.section-title.compact>.muted{font-size:8px}.style-note{padding:24px}.style-note h2{font-size:28px}.page-footer{padding:16px 20px calc(95px + env(safe-area-inset-bottom));font-size:8px}.garment-grid{gap:12px}.garment-info{padding:12px}.garment-info strong{font-size:11px}.garment-art{padding:19px 6px 25px}.garment-id{font-size:8px}.availability{font-size:8px}.catalog-toolbar{gap:10px}.search-field{padding:0 10px}.search-field input{font-size:10px}.select-field{min-width:0}.select-field select{width:100%;font-size:11px}.category-filters{gap:7px;margin-top:18px}.filter-chip{font-size:10px;padding:8px 12px;min-height:40px}.catalog-meta{align-items:start;font-size:9px}.catalog-meta>span{max-width:155px;text-align:right}.garment-dialog[open]{display:block}.detail-art{padding:20px}.detail-art svg{max-height:210px}.detail-body{padding:24px}.empty-state h2{font-size:23px}.empty-state p{font-size:12px}.large-empty{min-height:390px}.theme-options{gap:8px}.theme-options button{padding:22px 8px}.theme-options strong{font-size:11px}}
+@media(max-width:360px){main{padding-right:14px;padding-left:14px}.outfit-copy{padding-left:16px}.outfit-copy h2{font-size:34px}.quick-card strong{font-size:9px}.section-title h2{font-size:17px}.summary-card div>span{font-size:7px}.garment-grid{gap:9px}.bottom-nav a{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Mobile content must fit its tracks, including the complete SVG hit areas.
+   Absolute offsets/rotations in the desktop collage must not size mobile content. */
+@media(max-width:700px){
+  .app-shell,main,.topbar{min-width:0;max-width:100%}
+  .page-heading>div,.section-title>div,.quick-card,.quick-card>div,
+  .summary-card,.summary-card>div,.panel,.search-field,.empty-state,
+  .outfit-copy,.outfit-composition{min-width:0}
+  .section-title{flex-wrap:wrap}
+  .quick-card strong,.summary-card div>span,.empty-state h2{overflow-wrap:anywhere}
+  .garment-svg{max-width:100%}
+  .home-lower{grid-template-columns:minmax(0,1fr)}
+  .theme-options{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .featured-outfit{grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}
+  .outfit-copy .button{max-width:100%;white-space:normal}
+  .outfit-composition{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:repeat(3,minmax(0,1fr));
+    gap:6px;
+    padding:16px 10px;
+    border-radius:0 16px 16px 0;
+  }
+  .outfit-composition:before{width:90%;height:80%;pointer-events:none}
+  .outfit-piece,.outfit-piece:hover{
+    position:relative;
+    inset:auto;
+    width:100%;
+    min-width:0;
+    transform:none;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+  }
+  .outfit-piece .garment-svg{width:100%;height:90px;flex-shrink:0}
+  .outfit-piece>span{position:static;transform:none;max-width:100%;overflow-wrap:anywhere}
+  .header-actions{flex-shrink:0}
+  .bottom-nav>a{min-width:0}
+}

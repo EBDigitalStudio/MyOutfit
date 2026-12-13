@@ -1,0 +1,1230 @@
+[
+  {
+    "id": "R01",
+    "name": "Remera negra básica",
+    "category": "remeras",
+    "subcategory": "tee",
+    "brand": null,
+    "primaryColor": "#202124",
+    "secondaryColors": [],
+    "colorFamily": "negro",
+    "illustration": {
+      "model": "tee",
+      "details": "Lisa, cuello redondo",
+      "collarColor": "#202124",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "R02",
+    "name": "Remera azul marino básica",
+    "category": "remeras",
+    "subcategory": "tee",
+    "brand": null,
+    "primaryColor": "#1D355D",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "tee",
+      "details": "Lisa, cuello redondo",
+      "collarColor": "#1D355D",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "R03",
+    "name": "Remera marrón chocolate",
+    "category": "remeras",
+    "subcategory": "tee",
+    "brand": null,
+    "primaryColor": "#503329",
+    "secondaryColors": [],
+    "colorFamily": "marrón",
+    "illustration": {
+      "model": "tee",
+      "details": "Lisa, cuello redondo",
+      "collarColor": "#503329",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "R04",
+    "name": "Remera beige Old Navy",
+    "category": "remeras",
+    "subcategory": "trim-tee",
+    "brand": "Old Navy",
+    "primaryColor": "#B9B3A3",
+    "secondaryColors": [
+      "#FFFFFF"
+    ],
+    "colorFamily": "beige",
+    "illustration": {
+      "model": "trim-tee",
+      "details": "Textura tipo piqué, cuello redondo, doble línea blanca en cuello y mangas",
+      "collarColor": "#B9B3A3",
+      "trimColor": "#FFFFFF",
+      "sleeveTrim": true,
+      "logo": null,
+      "drawstring": false,
+      "texture": "pique",
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "J01",
+    "name": "Jean azul índigo oscuro",
+    "category": "jeans",
+    "subcategory": "jeans",
+    "brand": "Sonoma",
+    "primaryColor": "#233E65",
+    "secondaryColors": [
+      "#BD9759"
+    ],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "jeans",
+      "details": "Costuras doradas",
+      "collarColor": "#233E65",
+      "trimColor": "#BD9759",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "J02",
+    "name": "Jean negro lavado",
+    "category": "jeans",
+    "subcategory": "jeans",
+    "brand": "Sonoma",
+    "primaryColor": "#343436",
+    "secondaryColors": [
+      "#67676B"
+    ],
+    "colorFamily": "negro",
+    "illustration": {
+      "model": "jeans",
+      "details": "Tonos gris carbón",
+      "collarColor": "#343436",
+      "trimColor": "#67676B",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "J03",
+    "name": "Jean azul clásico slim",
+    "category": "jeans",
+    "subcategory": "slim",
+    "brand": null,
+    "primaryColor": "#49617B",
+    "secondaryColors": [
+      "#BCC4CB"
+    ],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "slim",
+      "details": "Lavado azul, costuras claras, corte slim",
+      "collarColor": "#49617B",
+      "trimColor": "#BCC4CB",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "S01",
+    "name": "Short marrón camel",
+    "category": "shorts",
+    "subcategory": "elastic-shorts",
+    "brand": null,
+    "primaryColor": "#8B7450",
+    "secondaryColors": [],
+    "colorFamily": "marrón",
+    "illustration": {
+      "model": "elastic-shorts",
+      "details": "Cintura elástica, cordón",
+      "collarColor": "#8B7450",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": true,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "S02",
+    "name": "Short beige caqui",
+    "category": "shorts",
+    "subcategory": "chino",
+    "brand": null,
+    "primaryColor": "#B5AD94",
+    "secondaryColors": [],
+    "colorFamily": "beige",
+    "illustration": {
+      "model": "chino",
+      "details": "Tipo chino, botón y presillas",
+      "collarColor": "#B5AD94",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "S03",
+    "name": "Short verde oliva",
+    "category": "shorts",
+    "subcategory": "elastic-shorts",
+    "brand": null,
+    "primaryColor": "#74786B",
+    "secondaryColors": [],
+    "colorFamily": "verde",
+    "illustration": {
+      "model": "elastic-shorts",
+      "details": "Cintura elástica, cordón",
+      "collarColor": "#74786B",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": true,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "S04",
+    "name": "Short gris medio",
+    "category": "shorts",
+    "subcategory": "elastic-shorts",
+    "brand": null,
+    "primaryColor": "#929493",
+    "secondaryColors": [],
+    "colorFamily": "gris",
+    "illustration": {
+      "model": "elastic-shorts",
+      "details": "Cintura elástica",
+      "collarColor": "#929493",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "S05",
+    "name": "Short azul marino",
+    "category": "shorts",
+    "subcategory": "elastic-shorts",
+    "brand": null,
+    "primaryColor": "#203653",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "elastic-shorts",
+      "details": "Diseño casual aproximado",
+      "collarColor": "#203653",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": true
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "S06",
+    "name": "Bermuda deportiva negra",
+    "category": "shorts",
+    "subcategory": "sport-shorts",
+    "brand": "AthletEx",
+    "primaryColor": "#24292F",
+    "secondaryColors": [],
+    "colorFamily": "negro",
+    "illustration": {
+      "model": "sport-shorts",
+      "details": "Cordón y bolsillos",
+      "collarColor": "#24292F",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": true,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "P01",
+    "name": "Jogger cargo verde militar",
+    "category": "joggers",
+    "subcategory": "cargo",
+    "brand": null,
+    "primaryColor": "#383F29",
+    "secondaryColors": [],
+    "colorFamily": "verde",
+    "illustration": {
+      "model": "cargo",
+      "details": "Bolsillos laterales, cintura y tobillos elásticos",
+      "collarColor": "#383F29",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "P02",
+    "name": "Jogger cargo beige caqui",
+    "category": "joggers",
+    "subcategory": "cargo",
+    "brand": null,
+    "primaryColor": "#B0A58A",
+    "secondaryColors": [],
+    "colorFamily": "beige",
+    "illustration": {
+      "model": "cargo",
+      "details": "Bolsillos laterales, cordón y tobillos elásticos",
+      "collarColor": "#B0A58A",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": true,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Media",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL01",
+    "name": "Polo gris claro Aéropostale",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": "Aéropostale",
+    "primaryColor": "#B8B9B7",
+    "secondaryColors": [
+      "#651F34"
+    ],
+    "colorFamily": "gris",
+    "illustration": {
+      "model": "polo",
+      "details": "Logo A87 bordó",
+      "collarColor": "#B8B9B7",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": "A87",
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL02",
+    "name": "Polo azul grisáceo Old Navy",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": "Old Navy",
+    "primaryColor": "#414D5C",
+    "secondaryColors": [
+      "#F4F1E8",
+      "#414D5C"
+    ],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "polo",
+      "details": "Cuello blanco con doble línea azul",
+      "collarColor": "#F4F1E8",
+      "trimColor": "#414D5C",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL03",
+    "name": "Polo azul marino Old Navy",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": "Old Navy",
+    "primaryColor": "#242D45",
+    "secondaryColors": [
+      "#FFFFFF"
+    ],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "polo",
+      "details": "Cuello marino con doble línea blanca",
+      "collarColor": "#242D45",
+      "trimColor": "#FFFFFF",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL04",
+    "name": "Polo verde menta Old Navy",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": "Old Navy",
+    "primaryColor": "#A3C5C1",
+    "secondaryColors": [
+      "#FFFFFF",
+      "#A3C5C1"
+    ],
+    "colorFamily": "verde",
+    "illustration": {
+      "model": "polo",
+      "details": "Cuello blanco con líneas verde menta",
+      "collarColor": "#FFFFFF",
+      "trimColor": "#A3C5C1",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL05",
+    "name": "Polo gris carbón Old Navy",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": "Old Navy",
+    "primaryColor": "#414345",
+    "secondaryColors": [],
+    "colorFamily": "gris",
+    "illustration": {
+      "model": "polo",
+      "details": "Diseño completamente liso",
+      "collarColor": "#414345",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL06",
+    "name": "Polo azul muy oscuro Old Navy",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": "Old Navy",
+    "primaryColor": "#292F36",
+    "secondaryColors": [
+      "#EEEDE6"
+    ],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "polo",
+      "details": "Doble línea clara en el cuello",
+      "collarColor": "#292F36",
+      "trimColor": "#EEEDE6",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL07",
+    "name": "Polo marrón terracota",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": null,
+    "primaryColor": "#895D4C",
+    "secondaryColors": [
+      "#E8DCCB"
+    ],
+    "colorFamily": "marrón",
+    "illustration": {
+      "model": "polo",
+      "details": "Detalles claros en cuello y pecho",
+      "collarColor": "#895D4C",
+      "trimColor": "#E8DCCB",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL08",
+    "name": "Polo gris liso",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": null,
+    "primaryColor": "#909295",
+    "secondaryColors": [],
+    "colorFamily": "gris",
+    "illustration": {
+      "model": "polo",
+      "details": "Sin detalles, color aproximado",
+      "collarColor": "#909295",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": true
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL09",
+    "name": "Polo celeste liso",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": null,
+    "primaryColor": "#9EC3DF",
+    "secondaryColors": [],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "polo",
+      "details": "Sin detalles, color aproximado",
+      "collarColor": "#9EC3DF",
+      "trimColor": null,
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": true
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "PL10",
+    "name": "Polo blanco y azul Old Navy",
+    "category": "polos",
+    "subcategory": "polo",
+    "brand": "Old Navy",
+    "primaryColor": "#FAFAF7",
+    "secondaryColors": [
+      "#174579",
+      "#FFFFFF"
+    ],
+    "colorFamily": "blanco",
+    "illustration": {
+      "model": "polo",
+      "details": "Cuello azul, doble línea blanca y bordes azules en mangas",
+      "collarColor": "#174579",
+      "trimColor": "#FFFFFF",
+      "sleeveTrim": true,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Casual elegante"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Primavera",
+      "Verano"
+    ],
+    "formality": 2,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "C01",
+    "name": "Nautica azul marino",
+    "category": "calzados",
+    "subcategory": "sport-shoe",
+    "brand": "Nautica",
+    "primaryColor": "#182943",
+    "secondaryColors": [
+      "#FFFFFF",
+      "#C53A3A"
+    ],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "sport-shoe",
+      "details": "Deportivo, suela blanca y detalles rojos",
+      "collarColor": "#182943",
+      "trimColor": "#C53A3A",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "C02",
+    "name": "Nike negro y rojo",
+    "category": "calzados",
+    "subcategory": "sport-shoe",
+    "brand": "Nike",
+    "primaryColor": "#202020",
+    "secondaryColors": [
+      "#EA2525",
+      "#FFFFFF"
+    ],
+    "colorFamily": "negro",
+    "illustration": {
+      "model": "sport-shoe",
+      "details": "Deportivo, logo rojo y suela blanca",
+      "collarColor": "#202020",
+      "trimColor": "#FFFFFF",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "C03",
+    "name": "Puma azul marino casual",
+    "category": "calzados",
+    "subcategory": "casual-shoe",
+    "brand": "Puma",
+    "primaryColor": "#252936",
+    "secondaryColors": [
+      "#FFFFFF"
+    ],
+    "colorFamily": "azul",
+    "illustration": {
+      "model": "casual-shoe",
+      "details": "Franja, cordones y suela blancos",
+      "collarColor": "#252936",
+      "trimColor": "#FFFFFF",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "C04",
+    "name": "Deportivo gris",
+    "category": "calzados",
+    "subcategory": "sport-shoe",
+    "brand": null,
+    "primaryColor": "#666970",
+    "secondaryColors": [
+      "#B8BBC1",
+      "#ECECE8"
+    ],
+    "colorFamily": "gris",
+    "illustration": {
+      "model": "sport-shoe",
+      "details": "Detalles gris claro y suela clara",
+      "collarColor": "#666970",
+      "trimColor": "#ECECE8",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  },
+  {
+    "id": "C05",
+    "name": "Puma totalmente blanco",
+    "category": "calzados",
+    "subcategory": "retro-shoe",
+    "brand": "Puma",
+    "primaryColor": "#F9F9F6",
+    "secondaryColors": [
+      "#FFFFFF"
+    ],
+    "colorFamily": "blanco",
+    "illustration": {
+      "model": "retro-shoe",
+      "details": "Estilo retro casual deportivo, franja blanca",
+      "collarColor": "#F9F9F6",
+      "trimColor": "#FFFFFF",
+      "sleeveTrim": false,
+      "logo": null,
+      "drawstring": false,
+      "texture": null,
+      "approximate": false
+    },
+    "compatibleStyles": [
+      "Casual",
+      "Relajado"
+    ],
+    "compatibleOccasions": [
+      "Día a día",
+      "Salida informal"
+    ],
+    "seasons": [
+      "Todo el año"
+    ],
+    "formality": 1,
+    "thermalComfort": "Ligera",
+    "quantity": null,
+    "availableQuantity": null,
+    "status": "available",
+    "timesWorn": null,
+    "lastWornAt": null
+  }
+]

@@ -1,0 +1,33 @@
+import { garmentSVG } from './illustrations.js';
+import { swatches } from './garment-card.js';
+import { escapeHTML } from '../utils/html.js';
+import { categories } from '../config.js';
+import { icon } from './icons.js';
+import { openGarmentEditor } from './garment-editor.js';
+import { getCatalog } from '../services/runtime.js';
+import { setGarmentStatus, removeGarment } from '../services/garments-service.js';
+import { confirmAction } from './confirmation-modal.js';
+import { perform } from './toast.js';
+import { states } from '../services/validation.js';
+export function showGarment(item) {
+  document.querySelector('dialog')?.close();
+  const trigger = document.activeElement;
+  const dialog = document.createElement('dialog');
+  dialog.className = 'garment-dialog';
+  dialog.setAttribute('aria-labelledby', 'detail-title');
+  dialog.innerHTML = `<button class="icon-button close-dialog" aria-label="Cerrar detalle">${icon('close')}</button><div class="detail-art">${garmentSVG(item)}</div><div class="detail-body"><p class="eyebrow">${categories[item.category]} · ${escapeHTML(item.id)}</p><h2 id="detail-title">${escapeHTML(item.name)}</h2><p>${escapeHTML(item.illustration.details)}</p><div class="swatches">${swatches(item)}<span>${escapeHTML(item.primaryColor)}</span></div><dl>${[['Marca',item.brand || 'Sin confirmar'],['Estado',states[item.status] || 'No disponible'],['Cantidad',item.quantity ?? 'Pendiente de confirmar'],['Cantidad disponible',item.availableQuantity ?? 'Pendiente de confirmar'],['Estilos',item.compatibleStyles.join(' · ')],['Ocasiones',item.compatibleOccasions.join(' · ')],['Temporadas',item.seasons.join(' · ')],['Formalidad estimada',`${item.formality}/5`],['Comodidad térmica estimada',item.thermalComfort],['Usos registrados',item.timesWorn ?? 'Sin registros'],['Último uso',item.lastWornAt || 'Sin registros']].map(([label,value])=>`<div><dt>${label}</dt><dd>${escapeHTML(value)}</dd></div>`).join('')}</dl>${item.illustration.approximate ? '<p class="notice">El diseño o la tonalidad de esta prenda es aproximado: no se dispone de fotografía.</p>' : ''}<p class="detail-note">Los colores son aproximados. Los usos se calculan desde tu historial.</p></div>`;
+  document.body.append(dialog);
+  document.body.classList.add('modal-open');
+  dialog.querySelector('button').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog) { const r=dialog.getBoundingClientRect(); if(event.clientX<r.left || event.clientX>r.right || event.clientY<r.top || event.clientY>r.bottom) dialog.close(); } });
+  dialog.addEventListener('close',()=>{ dialog.remove(); document.body.classList.remove('modal-open'); trigger?.focus(); },{once:true});
+  dialog.showModal();
+  const actions=document.createElement('div');actions.className='garment-management';
+  actions.innerHTML=`<div class="form-actions"><button class="button" data-edit>Editar prenda</button><button class="button secondary-button" data-duplicate>Duplicar</button><button class="button secondary-button" data-archive>${item.status==='archived'?'Restaurar':'Archivar'}</button></div><label class="editor-field"><span>Disponibilidad general</span><select data-status>${Object.entries(states).map(([key,label])=>`<option value="${key}" ${item.status===key?'selected':''}>${label}</option>`).join('')}</select></label><button class="text-link danger-text" data-delete>Eliminar definitivamente</button>`;
+  dialog.querySelector('.detail-body').append(actions);
+  actions.querySelector('[data-edit]').addEventListener('click',()=>{dialog.close();openGarmentEditor(item,getCatalog().rules);});
+  actions.querySelector('[data-duplicate]').addEventListener('click',()=>{dialog.close();openGarmentEditor(item,getCatalog().rules,{duplicate:true});});
+  actions.querySelector('[data-archive]').addEventListener('click',async()=>{if(await perform(()=>setGarmentStatus(item.id,item.status==='archived'?'available':'archived'),'Guardarropa actualizado'))dialog.close();});
+  actions.querySelector('[data-status]').addEventListener('change',async event=>{if(await perform(()=>setGarmentStatus(item.id,event.target.value),'Disponibilidad guardada'))dialog.close();});
+  actions.querySelector('[data-delete]').addEventListener('click',async()=>{dialog.close();if(await confirmAction({title:'¿Eliminar definitivamente esta prenda?',message:`Se eliminará ${item.name}. Podés archivarla si querés retirarla temporalmente. Los favoritos y usos conservarán su instantánea.`,accept:'Eliminar definitivamente',destructive:true}))await perform(()=>removeGarment(item.id),'Prenda eliminada');});
+}

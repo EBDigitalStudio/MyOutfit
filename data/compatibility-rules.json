@@ -1,0 +1,554 @@
+{
+  "version": 1,
+  "weights": {
+    "color": 40,
+    "occasion": 25,
+    "style": 20,
+    "climate": 10,
+    "preferences": 5
+  },
+  "families": {
+    "negro": "#202124",
+    "blanco": "#FAFAF7",
+    "gris": "#909295",
+    "marino": "#242D45",
+    "denim": "#49617B",
+    "celeste": "#9EC3DF",
+    "menta": "#A3C5C1",
+    "oliva": "#74786B",
+    "militar": "#383F29",
+    "beige": "#B9B3A3",
+    "caqui": "#B5AD94",
+    "camel": "#8B7450",
+    "chocolate": "#503329",
+    "terracota": "#895D4C",
+    "rojo": "#EA2525"
+  },
+  "matrix": {
+    "negro": {
+      "negro": 86,
+      "blanco": 96,
+      "gris": 96,
+      "marino": 76,
+      "denim": 76,
+      "celeste": 76,
+      "menta": 76,
+      "oliva": 96,
+      "militar": 96,
+      "beige": 96,
+      "caqui": 96,
+      "camel": 96,
+      "chocolate": 76,
+      "terracota": 76,
+      "rojo": 76
+    },
+    "blanco": {
+      "negro": 96,
+      "blanco": 86,
+      "gris": 96,
+      "marino": 96,
+      "denim": 96,
+      "celeste": 96,
+      "menta": 96,
+      "oliva": 96,
+      "militar": 96,
+      "beige": 96,
+      "caqui": 96,
+      "camel": 96,
+      "chocolate": 96,
+      "terracota": 96,
+      "rojo": 96
+    },
+    "gris": {
+      "negro": 96,
+      "blanco": 96,
+      "gris": 86,
+      "marino": 96,
+      "denim": 87,
+      "celeste": 96,
+      "menta": 96,
+      "oliva": 87,
+      "militar": 87,
+      "beige": 87,
+      "caqui": 87,
+      "camel": 87,
+      "chocolate": 96,
+      "terracota": 87,
+      "rojo": 87
+    },
+    "marino": {
+      "negro": 76,
+      "blanco": 96,
+      "gris": 96,
+      "marino": 86,
+      "denim": 76,
+      "celeste": 96,
+      "menta": 96,
+      "oliva": 76,
+      "militar": 76,
+      "beige": 96,
+      "caqui": 96,
+      "camel": 96,
+      "chocolate": 76,
+      "terracota": 76,
+      "rojo": 76
+    },
+    "denim": {
+      "negro": 76,
+      "blanco": 96,
+      "gris": 87,
+      "marino": 76,
+      "denim": 86,
+      "celeste": 76,
+      "menta": 96,
+      "oliva": 76,
+      "militar": 76,
+      "beige": 76,
+      "caqui": 76,
+      "camel": 76,
+      "chocolate": 96,
+      "terracota": 96,
+      "rojo": 76
+    },
+    "celeste": {
+      "negro": 76,
+      "blanco": 96,
+      "gris": 96,
+      "marino": 96,
+      "denim": 76,
+      "celeste": 86,
+      "menta": 76,
+      "oliva": 76,
+      "militar": 76,
+      "beige": 76,
+      "caqui": 96,
+      "camel": 76,
+      "chocolate": 76,
+      "terracota": 76,
+      "rojo": 76
+    },
+    "menta": {
+      "negro": 76,
+      "blanco": 96,
+      "gris": 96,
+      "marino": 96,
+      "denim": 96,
+      "celeste": 76,
+      "menta": 86,
+      "oliva": 76,
+      "militar": 76,
+      "beige": 76,
+      "caqui": 76,
+      "camel": 76,
+      "chocolate": 76,
+      "terracota": 76,
+      "rojo": 76
+    },
+    "oliva": {
+      "negro": 96,
+      "blanco": 96,
+      "gris": 87,
+      "marino": 76,
+      "denim": 76,
+      "celeste": 76,
+      "menta": 76,
+      "oliva": 86,
+      "militar": 76,
+      "beige": 96,
+      "caqui": 76,
+      "camel": 76,
+      "chocolate": 76,
+      "terracota": 76,
+      "rojo": 76
+    },
+    "militar": {
+      "negro": 96,
+      "blanco": 96,
+      "gris": 87,
+      "marino": 76,
+      "denim": 76,
+      "celeste": 76,
+      "menta": 76,
+      "oliva": 76,
+      "militar": 86,
+      "beige": 96,
+      "caqui": 96,
+      "camel": 76,
+      "chocolate": 76,
+      "terracota": 76,
+      "rojo": 76
+    },
+    "beige": {
+      "negro": 96,
+      "blanco": 96,
+      "gris": 87,
+      "marino": 96,
+      "denim": 76,
+      "celeste": 76,
+      "menta": 76,
+      "oliva": 96,
+      "militar": 96,
+      "beige": 86,
+      "caqui": 76,
+      "camel": 76,
+      "chocolate": 96,
+      "terracota": 96,
+      "rojo": 76
+    },
+    "caqui": {
+      "negro": 96,
+      "blanco": 96,
+      "gris": 87,
+      "marino": 96,
+      "denim": 76,
+      "celeste": 96,
+      "menta": 76,
+      "oliva": 76,
+      "militar": 96,
+      "beige": 76,
+      "caqui": 86,
+      "camel": 76,
+      "chocolate": 96,
+      "terracota": 96,
+      "rojo": 76
+    },
+    "camel": {
+      "negro": 96,
+      "blanco": 96,
+      "gris": 87,
+      "marino": 96,
+      "denim": 76,
+      "celeste": 76,
+      "menta": 76,
+      "oliva": 76,
+      "militar": 76,
+      "beige": 76,
+      "caqui": 76,
+      "camel": 86,
+      "chocolate": 76,
+      "terracota": 76,
+      "rojo": 76
+    },
+    "chocolate": {
+      "negro": 76,
+      "blanco": 96,
+      "gris": 96,
+      "marino": 76,
+      "denim": 96,
+      "celeste": 76,
+      "menta": 76,
+      "oliva": 76,
+      "militar": 76,
+      "beige": 96,
+      "caqui": 96,
+      "camel": 76,
+      "chocolate": 86,
+      "terracota": 76,
+      "rojo": 76
+    },
+    "terracota": {
+      "negro": 76,
+      "blanco": 96,
+      "gris": 87,
+      "marino": 76,
+      "denim": 96,
+      "celeste": 76,
+      "menta": 76,
+      "oliva": 76,
+      "militar": 76,
+      "beige": 96,
+      "caqui": 96,
+      "camel": 76,
+      "chocolate": 76,
+      "terracota": 86,
+      "rojo": 76
+    },
+    "rojo": {
+      "negro": 76,
+      "blanco": 96,
+      "gris": 87,
+      "marino": 76,
+      "denim": 76,
+      "celeste": 76,
+      "menta": 76,
+      "oliva": 76,
+      "militar": 76,
+      "beige": 76,
+      "caqui": 76,
+      "camel": 76,
+      "chocolate": 76,
+      "terracota": 76,
+      "rojo": 86
+    }
+  },
+  "neutralFamilies": [
+    "negro",
+    "blanco",
+    "gris"
+  ],
+  "earthFamilies": [
+    "chocolate",
+    "terracota",
+    "camel",
+    "caqui",
+    "beige",
+    "oliva",
+    "militar"
+  ],
+  "nauticalFamilies": [
+    "blanco",
+    "marino",
+    "celeste"
+  ],
+  "color": {
+    "pairWeights": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "secondaryWeight": 0.12,
+    "uniformPenalty": 7,
+    "contrastThreshold": 0.12,
+    "redAccentPenalty": 7,
+    "originalReferenceBonus": 1.5,
+    "unknownPair": 76
+  },
+  "garmentFamilies": {
+    "R01": "negro",
+    "R02": "marino",
+    "R03": "chocolate",
+    "R04": "beige",
+    "J01": "denim",
+    "J02": "negro",
+    "J03": "denim",
+    "S01": "camel",
+    "S02": "caqui",
+    "S03": "oliva",
+    "S04": "gris",
+    "S05": "marino",
+    "S06": "negro",
+    "P01": "militar",
+    "P02": "caqui",
+    "PL01": "gris",
+    "PL02": "marino",
+    "PL03": "marino",
+    "PL04": "menta",
+    "PL05": "gris",
+    "PL06": "marino",
+    "PL07": "terracota",
+    "PL08": "gris",
+    "PL09": "celeste",
+    "PL10": "blanco",
+    "C01": "marino",
+    "C02": "negro",
+    "C03": "marino",
+    "C04": "gris",
+    "C05": "blanco"
+  },
+  "styles": [
+    "Casual",
+    "Casual elegante",
+    "Minimalista",
+    "Urbano",
+    "Deportivo",
+    "Náutico",
+    "Tonos tierra"
+  ],
+  "modelStyles": {
+    "tee": [
+      96,
+      69,
+      96,
+      94,
+      92,
+      76,
+      75
+    ],
+    "trim-tee": [
+      94,
+      94,
+      92,
+      82,
+      76,
+      85,
+      90
+    ],
+    "polo": [
+      91,
+      98,
+      88,
+      66,
+      48,
+      93,
+      80
+    ],
+    "jeans": [
+      96,
+      91,
+      91,
+      92,
+      40,
+      74,
+      72
+    ],
+    "slim": [
+      95,
+      88,
+      92,
+      91,
+      38,
+      78,
+      72
+    ],
+    "chino": [
+      96,
+      98,
+      96,
+      65,
+      43,
+      98,
+      96
+    ],
+    "elastic-shorts": [
+      96,
+      70,
+      86,
+      81,
+      79,
+      80,
+      84
+    ],
+    "sport-shorts": [
+      80,
+      32,
+      60,
+      86,
+      99,
+      40,
+      40
+    ],
+    "cargo": [
+      88,
+      61,
+      73,
+      99,
+      76,
+      45,
+      94
+    ],
+    "sport-shoe": [
+      88,
+      48,
+      62,
+      94,
+      97,
+      65,
+      52
+    ],
+    "casual-shoe": [
+      98,
+      97,
+      95,
+      91,
+      68,
+      96,
+      85
+    ],
+    "retro-shoe": [
+      98,
+      98,
+      99,
+      91,
+      65,
+      97,
+      91
+    ]
+  },
+  "garmentStyleOverrides": {
+    "J01": {
+      "Casual elegante": 97
+    },
+    "J02": {
+      "Casual elegante": 97,
+      "Urbano": 98
+    }
+  },
+  "occasions": {
+    "Universidad": {
+      "Casual": 0.6,
+      "Minimalista": 0.4
+    },
+    "Cine": {
+      "Casual": 0.7,
+      "Casual elegante": 0.3
+    },
+    "Cita": {
+      "Casual elegante": 0.75,
+      "Casual": 0.25
+    },
+    "Restaurante": {
+      "Casual elegante": 0.8,
+      "Casual": 0.2
+    },
+    "Paseo": {
+      "Casual": 0.8,
+      "Deportivo": 0.2
+    },
+    "Salida con amigos": {
+      "Casual": 0.6,
+      "Urbano": 0.4
+    },
+    "Fiesta informal": {
+      "Casual elegante": 0.5,
+      "Urbano": 0.5
+    },
+    "Reunión familiar": {
+      "Casual": 0.5,
+      "Casual elegante": 0.5
+    },
+    "Actividad deportiva": {
+      "Deportivo": 1
+    },
+    "Uso cotidiano": {
+      "Casual": 1
+    }
+  },
+  "climates": {
+    "Mucho calor": {
+      "remeras": 97,
+      "polos": 87,
+      "jeans": 47,
+      "shorts": 99,
+      "joggers": 53,
+      "calzados": 82
+    },
+    "Cálido": {
+      "remeras": 95,
+      "polos": 95,
+      "jeans": 75,
+      "shorts": 98,
+      "joggers": 76,
+      "calzados": 88
+    },
+    "Templado": {
+      "remeras": 90,
+      "polos": 94,
+      "jeans": 97,
+      "shorts": 83,
+      "joggers": 96,
+      "calzados": 93
+    },
+    "Fresco": {
+      "remeras": 67,
+      "polos": 69,
+      "jeans": 97,
+      "shorts": 42,
+      "joggers": 97,
+      "calzados": 90
+    }
+  },
+  "hours": [
+    "Día",
+    "Noche"
+  ]
+}
