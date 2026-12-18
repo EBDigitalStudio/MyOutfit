@@ -15,6 +15,33 @@ try {
   const context=await browser.newContext({viewport:{width,height:844},isMobile:width<1000,hasTouch:width<1000,deviceScaleFactor:1});
   const page=await context.newPage(),errors=[];
   page.on('pageerror',error=>errors.push(error.message));
+  async function verifyDates(selector,columns){
+   const grid=page.locator(selector);
+   for(const theme of ['light','dark']){
+    await page.emulateMedia({colorScheme:theme});
+    for(const date of ['','2026-01-10']){
+     for(const input of await grid.locator('input[type=date]').all())await input.fill(date);
+     const {boxes,gap,aligned}=await grid.evaluate(el=>{
+      const fields=[...el.querySelectorAll('input,select')];
+      const boxes=fields.map(field=>field.getBoundingClientRect().toJSON());
+      const aligned=fields.every((field,i)=>{
+       const label=field.parentElement.getBoundingClientRect();
+       return Math.abs(boxes[i].left-label.left)<1&&Math.abs(boxes[i].right-label.right)<1;
+      });
+      return {boxes,aligned,gap:parseFloat(getComputedStyle(el).columnGap)};
+     });
+     const label=JSON.stringify({width,selector,theme,date,boxes});
+     assert.ok(aligned&&gap>0,label);
+     assert.equal(boxes.length,selector.startsWith('#history-content')?4:2);
+     for(const [i,box] of boxes.entries()){
+      assert.ok(box.left>=0&&box.right<=width&&Math.abs(box.width-boxes[0].width)<1&&box.height===boxes[0].height,label);
+      if(i%columns)assert.ok(box.top===boxes[i-1].top&&Math.abs(box.left-boxes[i-1].right-gap)<1,label);
+      if(i>=columns)assert.ok(box.top>boxes[i-columns].bottom&&box.left===boxes[i-columns].left,label);
+     }
+     checked++;
+    }
+   }
+  }
   async function verify(label){
    const metrics=await page.evaluate(()=>{
     const client=document.documentElement.clientWidth;
@@ -60,7 +87,7 @@ try {
   await page.keyboard.press('Escape');
   await page.locator('dialog').waitFor({state:'detached'});
   await page.locator('[data-use="0"]').click();
-  await page.locator('#usage-form [name=date]').fill('2026-01-10');
+  await verifyDates('#usage-form .form-grid',width===320?1:2);
   await page.getByRole('button',{name:'Guardar uso',exact:true}).click();
   await page.locator('#usage-form').waitFor({state:'detached'});
   await page.goto(`${base}/#historial`);
@@ -69,14 +96,8 @@ try {
   for(const theme of ['light','dark']){
    await page.emulateMedia({colorScheme:theme});
    await verify(`${width}/${theme}/historial-con-datos`);
-   const boxes=await page.locator('.library-filters :is(input,select)').evaluateAll(fields=>fields.map(el=>el.getBoundingClientRect().toJSON()));
-   assert.equal(boxes.length,4);
-   assert.ok(boxes.every(box=>box.height===boxes[0].height&&Math.abs(box.width-boxes[0].width)<1));
-   assert.equal(boxes[0].y,boxes[1].y);
-   assert.equal(boxes[2].y,boxes[3].y);
-   if(width<=430)assert.ok(boxes[2].y>boxes[0].y);
-   if(width>=1280)assert.equal(boxes[2].y,boxes[0].y);
   }
+  await verifyDates('#history-content .library-filters',width>=1280?4:2);
   const count=()=>page.locator('#history-count').textContent();
   assert.equal(await count(),'1 uso registrado');
   await page.locator('[name=start]').fill('2026-01-11');
@@ -84,6 +105,12 @@ try {
   await page.locator('[name=start]').fill('2026-01-10');
   await page.locator('[name=end]').fill('2026-01-10');
   assert.equal(await count(),'1 uso registrado');
+  await page.locator('[data-edit-usage="0"]').click();
+  await verifyDates('#usage-form .form-grid',width===320?1:2);
+  await page.locator('#usage-form [data-cancel]').click();
+  await page.goto(`${base}/#estadisticas`);
+  await page.locator('#stats-start').waitFor();
+  await verifyDates('.real-statistics .library-filters',2);
   await page.goto(`${base}/#guardarropa`);await page.locator('.garment-card').first().click();await verify(`${width}/detalle-prenda`);
   assert.deepEqual(errors,[],'Errores JavaScript');
   console.log(`${engine}: ${width}px, ${testedRoutes.length} secciones en ambos temas y pruebas interactivas OK`);
