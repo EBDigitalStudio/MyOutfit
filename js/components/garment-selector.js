@@ -19,5 +19,5 @@ export function openGarmentSelector(items,slot,selected,onSelect) {
  dialog.querySelector('#outer-auto')?.addEventListener('click',()=>{dialog.close();onSelect('');});
  dialog.querySelector('#unpin').addEventListener('click',()=>{dialog.close();onSelect(slot==='outer'?'__none__':'');});
  dialog.querySelector('#selector-grid').addEventListener('click',event=>{const id=event.target.closest('[data-pick]')?.dataset.pick;if(id){dialog.close();onSelect(id);}});
- draw();search.focus();
+ draw();
 }

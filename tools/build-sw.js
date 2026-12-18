@@ -1,6 +1,6 @@
 // Actualizar VERSION al publicar cambios. Este generador es opcional: sw.js se publica listo.
 import { readdir, writeFile } from 'node:fs/promises';
-const VERSION='4.0.1';
+const VERSION='4.0.2';
 async function walk(dir){const entries=await readdir(dir,{withFileTypes:true});const nested=await Promise.all(entries.map(item=>item.isDirectory()?walk(`${dir}/${item.name}`):`${dir}/${item.name}`));return nested.flat();}
 const files=['index.html','manifest.json',...(await Promise.all(['css','js','data','assets'].map(walk))).flat()].sort();
 const source=`const VERSION=${JSON.stringify(VERSION)};

@@ -1,4 +1,4 @@
-const VERSION="4.0.1";
+const VERSION="4.0.2";
 const PREFIX='myoutfit:'+encodeURIComponent(self.registration.scope)+':';
 const CACHE=PREFIX+VERSION;
 const FILES=[

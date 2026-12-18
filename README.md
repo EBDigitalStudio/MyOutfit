@@ -1,4 +1,4 @@
-# MyOutfit · 4.0.1
+# MyOutfit · 4.0.2
 
 **Your wardrobe. Your style.** Guardarropa personal, generador contextual, atuendos formales, favoritos e historial. HTML, CSS, JavaScript ES Modules, SVG, JSON, IndexedDB y PWA; sin frameworks, backend ni dependencias de ejecución. Conserva el diseño y los modos claro, oscuro y sistema.
 
@@ -63,7 +63,7 @@ Las copias antiguas de esquema 1 siguen siendo válidas. Las nuevas admiten tres
 
 Sitio existente: **https://ebdigitalstudio.github.io/MyOutfit/**. Repositorio existente: **https://github.com/EBDigitalStudio/MyOutfit**, rama `main`. Se conservan las rutas relativas, el dominio, el manifest y el alcance del Service Worker.
 
-`sw.js` utiliza la versión **4.0.1** y precarga los recursos locales. La actualización se comprueba al registrar el worker, al volver a la pestaña y al recuperar conexión. El usuario puede guardar los formularios abiertos antes de aceptar «Actualizar ahora». Al activar, se retiran únicamente las cachés con el prefijo de MyOutfit para ese alcance; IndexedDB permanece intacto. El modo offline requiere una primera carga completa.
+`sw.js` utiliza la versión **4.0.2** y precarga los recursos locales. La actualización se comprueba al registrar el worker, al volver a la pestaña y al recuperar conexión. El usuario puede guardar los formularios abiertos antes de aceptar «Actualizar ahora». Al activar, se retiran únicamente las cachés con el prefijo de MyOutfit para ese alcance; IndexedDB permanece intacto. El modo offline requiere una primera carga completa.
 
 Para regenerar el manifiesto de caché después de modificar recursos:
 
